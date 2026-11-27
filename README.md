@@ -1,4 +1,4 @@
-# mc-unpack
+<h1 align="center"><img src="docs/title.png" alt="mc-unpack" width="348"></h1>
 
 mc-unpack reads Minecraft: Java Edition block models, item models, textures and world saves from the user's own files for asset-tool and game-rewrite developers.
 
